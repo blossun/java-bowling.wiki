@@ -1,0 +1,1 @@
+- [step1 - 질문 삭제하기 기능 리팩토링](https://github.com/next-step/java-bowling/pull/844)
